@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+:root{--theme1: #9e2a0d; --theme2: #757b66; --black:#2C3A47; --light:rgb(246, 234, 238);}
+body{color: var(--black);}
+*{  font-family: "Playfair Display", serif;}
+h1,h2,h3,h4,h5,.logo{   font-family: "Bricolage Grotesque", sans-serif;}
+.tag{    font-family: "Great Vibes", cursive;}
+
+.bg1{background-color:var(--theme1) ;color:white;}
+.bg2{background-color: var(--theme2);}
+.bg3{background-color: var(--light);}
+.fg3{background-color: var(--black);}
+.fg1{background-color: var(--theme1);}
+.fg2{background-color: var(--theme2);}
+
+
+.text-justify{text-align: justify;}
+a{text-decoration: none;}
+.banner{background-image: url("../../images/banner.png"); background-position: center; text-align: center;
+background-size: cover;}
+.banner div{padding-block: 100px; background-color: rgba(246,234,238,0.6);}
+.banner a{color: var(--black)}
+#aboutbanner{background-image: url("../../images/bg.jpg"); background-position: center;
+background-size: cover;}
+
+footer a{
+    color: black;
+}
